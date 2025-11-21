@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Aluguéis Imobiliário",
+  "description": "Um aplicativo para controle administrativo de aluguéis para imobiliárias, permitindo o cadastro de imóveis, gestão de contratos, controle de boletos e alertas de prazos.",
+  "requestFramePermissions": []
+}
